@@ -4,34 +4,32 @@
     "slug": "formule",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./src/assets/images/icon.png",
     "scheme": "formule",
     "userInterfaceStyle": "automatic",
-    // "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#31bdff",
-        "foregroundImage": "./assets/images/galinha.png",
-        "backgroundImage": "./assets/images/galinha.png",
-        "monochromeImage": "./assets/images/galinha.png"
+        "foregroundImage": "./src/assets/images/galinha.png",
+        "backgroundImage": "./src/assets/images/galinha.png",
+        "monochromeImage": "./src/assets/images/galinha.png"
       },
-      // "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "package": "com.somentecodigos.formule"
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/galinha.png"
+      "favicon": "./src/assets/images/galinha.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/galinha.png",
+          "image": "./src/assets/images/galinha.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#31bdff",
@@ -39,7 +37,8 @@
             "backgroundColor": "#31bdff"
           }
         }
-      ]
+      ],
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,

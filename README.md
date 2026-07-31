@@ -16,7 +16,17 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+Perfeito.
+Vou montar uma Home profissional para Expo + React Native + TypeScript, com foco em:
+
+- Saudação com nome do usuário
+- histórico de fórmulas criadas
+- histórico de atividades
+- ingredientes recomendados por tipo de animal
+- interface amigável, moderna e organizada
+- pensada para mobile real, não só “bonitinha”
+
+Como você gosta de estrutura clara e escalável, vou te entregar em um formato que já pode virar base do projeto.
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)
 - [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
