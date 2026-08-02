@@ -1,21 +1,24 @@
 import { type SQLiteDatabase } from "expo-sqlite";
 
 export async function initializeDatabase(database: SQLiteDatabase) {
-  await database.execAsync(
-    `
+  await database.execAsync(`
+    PRAGMA journal_mode = WAL;
+    PRAGMA foreign_keys = ON;
+
+    
     CREATE TABLE IF NOT EXISTS ingredients (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       name TEXT NOT NULL,
-      category TEXT NOT NULL,
-      crude_protein REAL DEFAULT 0,
-      metabolizable_energy REAL DEFAULT 0,
-      fiber REAL DEFAULT 0,
-      calcium REAL DEFAULT 0,
-      phosphorus REAL DEFAULT 0,
-      cost_per_kg REAL DEFAULT 0,
-      is_active INTEGER DEFAULT 1,
-      created_at TEXT DEFAULT CURRENT_TIMESTAMP
-    );
-  `,
-  );
+      price_per_kg REAL NULL,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+      );
+    
+    CREATE TABLE IF NOT EXISTS animals (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT NOT NULL
+      );
+`);
+  // INSERT INTO ingredients (name) VALUES ('Arroz Moído');
+  // DROP TABLE IF EXISTS ingredients;
+  // DELETE FROM ingredients WHERE name = 'Arroz Moído';
 }
